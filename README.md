@@ -8,10 +8,6 @@
 
 Olá, me chamo Marcos Fernando Farias, sou estudante de Engenharia de Software na UNINTER com foco em migrar para as áreas de back-end e front-end. Sempre tive curiosidade por tecnologia e constantemente aprofundo meus conhecimentos para me desenvolver como profissional.
 
-<div align="left">
-  <img src="https://streak-stats.demolab.com?user=MarcosFarias7&locale=pt-br&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="170" alt="streak graph"  />
-</div>
-
 ## My Stacks
 
 <div data-importer="techs" align="left">
