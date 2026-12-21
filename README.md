@@ -13,6 +13,8 @@ Olá, me chamo Marcos Fernando Farias, sou estudante de Engenharia de Software n
 <div data-importer="techs" align="left">
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
+  <img width="12"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="30" alt="SQLite logo" />   
 </div>
 
 ## Contato
